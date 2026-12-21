@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SolidWorks to URDF Exporter + ROS2 tcp frame -->
+<robot name="wlkata_miromax_parallel_gripper">
+  <link name="tool_base">
+    <inertial>
+      <origin xyz="0.00254525106941256 0.000171737666686905 -0.0194083952028605" rpy="0 0 0" />
+      <mass value="0.0368205603351461" />
+      <inertia
+        ixx="1.07324646058119E-05"
+        ixy="-5.50705544193003E-08"
+        ixz="3.4964638863083E-08"
+        iyy="6.50058977089396E-06"
+        iyz="-7.75268103456465E-08"
+        izz="1.2110360303482E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/tool_base.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/tool_base.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="finger_left">
+    <inertial>
+      <origin xyz="0.00646044104037177 -0.00410373554274142 -0.0264320406914721" rpy="0 0 0" />
+      <mass value="0.00588469250069149" />
+      <inertia
+        ixx="3.99710512764593E-07"
+        ixy="2.54678227668258E-08"
+        ixz="-6.28760678041528E-08"
+        iyy="6.62036128432001E-07"
+        iyz="1.22488772941233E-08"
+        izz="3.80803217868322E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_left.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="tool_base_to_finger_left" type="prismatic">
+    <origin xyz="0.02385 -0.0215 -0.02" rpy="1.5708 0 0" />
+    <parent link="tool_base" />
+    <child link="finger_left" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.026" upper="0" effort="100.1" velocity="1.1" />
+  </joint>
+
+  <link name="finger_right">
+    <inertial>
+      <origin xyz="0.00646044104037195 0.00410373554274134 0.0264320406914721" rpy="0 0 0" />
+      <mass value="0.00588469250069149" />
+      <inertia
+        ixx="3.99710512764594E-07"
+        ixy="-2.54678227668259E-08"
+        ixz="6.28760678041525E-08"
+        iyy="6.62036128432001E-07"
+        iyz="1.22488772941242E-08"
+        izz="3.80803217868321E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_right.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="tool_base_to_finger_right" type="prismatic">
+    <origin xyz="0.02385 0.0215 -0.035" rpy="1.5708 0 0" />
+    <parent link="tool_base" />
+    <child link="finger_right" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+    <mimic joint="tool_base_to_finger_left" multiplier="-1" offset="0" />
+  </joint>
+
+  <!-- Empty TCP frame at approximate grasp center; tune xyz/rpy after measuring in CAD/RViz -->
+  <link name="tcp" />
+  <joint name="tool_base_to_tcp" type="fixed">
+    <origin xyz="0.07 0 -0.0275" rpy="0 0 0" />
+    <parent link="tool_base" />
+    <child link="tcp" />
+  </joint>
+</robot>

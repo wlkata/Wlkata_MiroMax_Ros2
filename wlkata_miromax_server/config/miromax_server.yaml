@@ -1,0 +1,26 @@
+wlkata_miromax_server:
+  ros__parameters:
+    # auto picks Espressif USB JTAG/serial 303A:1001. ttyACM numbers change after replug.
+    serial_port: "auto"
+    baud_rate: 115200
+    timeout: 1.0
+    simulate: false
+    sdk_debug: false
+    status_hz: 10.0
+    # MiroMax feed rate. Official SDK example uses speed(4000) -> F4000.
+    speed: 4000.0
+    # Homing can take longer than a normal joint move.
+    idle_timeout: 90.0
+    homing_mode: 8
+    gripper_max_opening_m: 0.026
+    # Electric gripper IO port. SDK supports 20-23.
+    gripper_pin: 20
+    gripper_speed: 5
+    # If true, send every FollowJointTrajectory waypoint.
+    # Dense MoveIt trajectories may be slow on the serial controller.
+    execute_all_trajectory_points: true
+    # joint_state_publisher_gui publishes here when display is launched with real_robot:=true
+    follow_joint_command: true
+    joint_command_topic: "/miromax/joint_command"
+    joint_command_deadband: 0.015
+    joint_command_debounce: 0.2

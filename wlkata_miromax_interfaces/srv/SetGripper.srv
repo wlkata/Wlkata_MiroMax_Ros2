@@ -1,0 +1,9 @@
+# Gripper has two states only: opening < 0.5 closed, opening >= 0.5 open
+float64 opening
+# Wait until the gripper command finishes
+bool wait
+# Electric gripper IO port. SDK supports 20-23. 0 keeps the current port.
+int32 pin
+---
+bool success
+string message

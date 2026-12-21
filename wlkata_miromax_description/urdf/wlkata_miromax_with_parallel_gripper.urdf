@@ -1,0 +1,938 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="wlkata_miromax_with_parallel_gripper">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0031444 0.00026628 0.01477"
+        rpy="0 0 0" />
+      <mass
+        value="0.064495" />
+      <inertia
+        ixx="7.6876E-05"
+        ixy="2.1051E-08"
+        ixz="2.412E-06"
+        iyy="8.5312E-05"
+        iyz="7.3502E-08"
+        izz="0.00014498" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.58824 0.68235 0.81961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="0.018398 -0.0087192 -0.021276"
+        rpy="0 0 0" />
+      <mass
+        value="0.085217" />
+      <inertia
+        ixx="5.2168E-05"
+        ixy="1.9161E-06"
+        ixz="-1.7858E-05"
+        iyy="9.6894E-05"
+        iyz="2.4162E-06"
+        izz="9.0037E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.58824 0.68235 0.81961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.098"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.914"
+      upper="2.897"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.00030932 -0.045198 0.069852"
+        rpy="0 0 0" />
+      <mass
+        value="0.083975" />
+      <inertia
+        ixx="0.00032736"
+        ixy="-3.7078E-07"
+        ixz="6.7516E-07"
+        iyy="0.00034554"
+        iyz="7.5265E-07"
+        izz="2.4429E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.99608 0.63529 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0.0430000000058824 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="1.49837979472276E-05 0.999999999887743 0" />
+    <limit
+      lower="-1.3963"
+      upper="1.7453"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="-0.00039587 -0.01718 0.014435"
+        rpy="0 0 0" />
+      <mass
+        value="0.0691" />
+      <inertia
+        ixx="2.867E-05"
+        ixy="2.7529E-07"
+        ixz="-2.7519E-07"
+        iyy="3.7838E-05"
+        iyz="-4.7779E-06"
+        izz="2.3345E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.58824 0.68235 0.81961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="0 0 0.155"
+      rpy="0 0 0" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="1.4984E-05 1 0" />
+    <limit
+      lower="-1.3963"
+      upper="1.2217"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="-0.14338 -0.00014079 -3.4356E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.025851" />
+      <inertia
+        ixx="3.8398E-06"
+        ixy="-6.0816E-08"
+        ixz="-3.8716E-08"
+        iyy="3.4497E-05"
+        iyz="1.3899E-10"
+        izz="3.448E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.58824 0.68235 0.81961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="0.206 0.00049627 0.0388"
+      rpy="0 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="1 -1.4984E-05 0" />
+    <limit
+      lower="-2.74"
+      upper="2.722"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="-0.17189 0.00059703 -0.13176"
+        rpy="0 0 0" />
+      <mass
+        value="1.0831" />
+      <inertia
+        ixx="0.010912"
+        ixy="0.0001869"
+        ixz="-0.0059494"
+        iyy="0.021532"
+        iyz="0.0004798"
+        izz="0.012137" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.58824 0.68235 0.81961 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="1.4984E-05 1 0" />
+    <limit
+      lower="-3.665"
+      upper="0.462"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="-0.17189 0.00059703 -0.083165"
+        rpy="0 0 0" />
+      <mass
+        value="1.0831" />
+      <inertia
+        ixx="0.010912"
+        ixy="0.0001869"
+        ixz="-0.0059494"
+        iyy="0.021532"
+        iyz="0.0004798"
+        izz="0.012137" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.0486"
+      rpy="0 0 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-6.283"
+      upper="6.283"
+      effort="100.1"
+      velocity="1.1" />
+  </joint>
+  <link
+    name="link5_1">
+    <inertial>
+      <origin
+        xyz="-0.17189 0.00059703 -0.13176"
+        rpy="0 0 0" />
+      <mass
+        value="1.0831" />
+      <inertia
+        ixx="0.010912"
+        ixy="0.0001869"
+        ixz="-0.0059494"
+        iyy="0.021532"
+        iyz="0.0004798"
+        izz="0.012137" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link5_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link5_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint5_1"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link5_1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link4_1">
+    <inertial>
+      <origin
+        xyz="-0.17189 0.00059703 -0.13176"
+        rpy="0 0 0" />
+      <mass
+        value="1.0831" />
+      <inertia
+        ixx="0.010912"
+        ixy="0.0001869"
+        ixz="-0.0059494"
+        iyy="0.021532"
+        iyz="0.0004798"
+        izz="0.012137" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link4_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.99608 0.63529 0.4 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link4_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint4_1"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link4_1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link3_1">
+    <inertial>
+      <origin
+        xyz="-0.059747 0.0005303 0.03603"
+        rpy="0 0 0" />
+      <mass
+        value="0.046712" />
+      <inertia
+        ixx="9.9608E-06"
+        ixy="-1.5752E-09"
+        ixz="1.3552E-07"
+        iyy="6.4187E-06"
+        iyz="1.5483E-08"
+        izz="5.9334E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3_1"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link3_1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link3_2">
+    <inertial>
+      <origin
+        xyz="4.3529E-05 0.0068772 -0.00055899"
+        rpy="0 0 0" />
+      <mass
+        value="0.072738" />
+      <inertia
+        ixx="1.2921E-05"
+        ixy="4.5609E-09"
+        ixz="4.8708E-08"
+        iyy="2.0947E-05"
+        iyz="-2.4949E-07"
+        izz="1.2005E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link3_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3_2"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link3_2" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link1_1">
+    <inertial>
+      <origin
+        xyz="-1.1547E-07 -0.0077061 -0.0519"
+        rpy="0 0 0" />
+      <mass
+        value="0.0056413" />
+      <inertia
+        ixx="4.7481E-06"
+        ixy="3.1979E-11"
+        ixz="-5.287E-22"
+        iyy="6.8823E-06"
+        iyz="2.5388E-21"
+        izz="1.1623E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1_1"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link1_1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link1_2">
+    <inertial>
+      <origin
+        xyz="2.1434E-05 0.020573 -0.025154"
+        rpy="0 0 0" />
+      <mass
+        value="0.18941" />
+      <inertia
+        ixx="5.9009E-05"
+        ixy="-5.5677E-08"
+        ixz="3.6236E-09"
+        iyy="4.5257E-05"
+        iyz="-1.9824E-06"
+        izz="9.0106E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1_2"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link1_2" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="link1_3">
+    <inertial>
+      <origin
+        xyz="0.043025 0.019594 -0.00036161"
+        rpy="0 0 0" />
+      <mass
+        value="0.13089" />
+      <inertia
+        ixx="2.5145E-05"
+        ixy="5.0208E-09"
+        ixz="-9.9437E-08"
+        iyy="3.7909E-05"
+        iyz="-2.5007E-07"
+        izz="2.4238E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/link1_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1_3"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link1_3" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+  <link
+    name="base_link1">
+    <inertial>
+      <origin
+        xyz="-0.060738 -0.0012218 0.023926"
+        rpy="0 0 0" />
+      <mass
+        value="0.03313" />
+      <inertia
+        ixx="1.8902E-05"
+        ixy="-1.0453E-07"
+        ixz="-2.9528E-07"
+        iyy="6.0127E-06"
+        iyz="1.3204E-07"
+        izz="1.9339E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/base_link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://wlkata_miromax_description/meshes/base_link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_joint1"
+    type="fixed">
+    <origin
+      xyz="0 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="base_link1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+
+  <!-- Mount parallel gripper on wrist flange; tune xyz/rpy to match real installation -->
+  <joint name="link6_to_tool_base" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="link6" />
+    <child link="tool_base" />
+  </joint>
+
+<link name="tool_base">
+    <inertial>
+      <origin xyz="0.00254525106941256 0.000171737666686905 -0.0194083952028605" rpy="0 0 0" />
+      <mass value="0.0368205603351461" />
+      <inertia
+        ixx="1.07324646058119E-05"
+        ixy="-5.50705544193003E-08"
+        ixz="3.4964638863083E-08"
+        iyy="6.50058977089396E-06"
+        iyz="-7.75268103456465E-08"
+        izz="1.2110360303482E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/tool_base.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/tool_base.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="finger_left">
+    <inertial>
+      <origin xyz="0.00646044104037177 -0.00410373554274142 -0.0264320406914721" rpy="0 0 0" />
+      <mass value="0.00588469250069149" />
+      <inertia
+        ixx="3.99710512764593E-07"
+        ixy="2.54678227668258E-08"
+        ixz="-6.28760678041528E-08"
+        iyy="6.62036128432001E-07"
+        iyz="1.22488772941233E-08"
+        izz="3.80803217868322E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_left.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_left.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="tool_base_to_finger_left" type="prismatic">
+    <origin xyz="0.02385 -0.0215 -0.02" rpy="1.5708 0 0" />
+    <parent link="tool_base" />
+    <child link="finger_left" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.026" upper="0" effort="100.1" velocity="1.1" />
+  </joint>
+
+  <link name="finger_right">
+    <inertial>
+      <origin xyz="0.00646044104037195 0.00410373554274134 0.0264320406914721" rpy="0 0 0" />
+      <mass value="0.00588469250069149" />
+      <inertia
+        ixx="3.99710512764594E-07"
+        ixy="-2.54678227668259E-08"
+        ixz="6.28760678041525E-08"
+        iyy="6.62036128432001E-07"
+        iyz="1.22488772941242E-08"
+        izz="3.80803217868321E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_right.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.33333 0.33333 0.33333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://wlkata_miromax_parallel_gripper/meshes/finger_right.STL" />
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="tool_base_to_finger_right" type="prismatic">
+    <origin xyz="0.02385 0.0215 -0.035" rpy="1.5708 0 0" />
+    <parent link="tool_base" />
+    <child link="finger_right" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0" effort="0" velocity="0" />
+    <mimic joint="tool_base_to_finger_left" multiplier="-1" offset="0" />
+  </joint>
+
+  <!-- Empty TCP frame at approximate grasp center; tune xyz/rpy after measuring in CAD/RViz -->
+  <link name="tcp" />
+  <joint name="tool_base_to_tcp" type="fixed">
+    <origin xyz="0.07 0 -0.0275" rpy="0 0 0" />
+    <parent link="tool_base" />
+    <child link="tcp" />
+  </joint>
+</robot>

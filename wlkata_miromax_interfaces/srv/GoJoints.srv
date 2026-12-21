@@ -1,0 +1,7 @@
+# Target joint positions in radians, order: joint1 .. joint6
+float64[] positions
+# Wait until the controller reports Idle
+bool wait
+---
+bool success
+string message

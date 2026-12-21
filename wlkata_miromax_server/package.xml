@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>wlkata_miromax_server</name>
+  <version>1.0.0</version>
+  <description>Serial server for the WLKATA MiroMax arm. GUI, MoveIt and custom nodes talk to this node instead of opening the serial port themselves. Real-robot mode depends on wlkatapython 1.0.0.</description>
+  <maintainer email="136645224gg@gmail.com">cxy</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>control_msgs</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <exec_depend>action_msgs</exec_depend>
+  <exec_depend>wlkata_miromax_interfaces</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-serial</exec_depend>
+  <exec_depend>python3-tk</exec_depend>
+  <exec_depend>wlkata_miromax_description</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <!-- Real-robot mode depends on the official wlkatapython SDK 1.0.0. -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
